@@ -1,0 +1,1 @@
+A levegő előkészítő leírása, üzemeltetése, tisztítása, illetve a Nyomásmérő bekötése.
