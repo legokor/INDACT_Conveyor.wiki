@@ -1,0 +1,1 @@
+A Conveyor felépítése alapvetően moduláris, az egyek munkaállomások egymástól jól elkülöníthetőek. Az al-oldalakon találhatóak az ezekhez szükséges tudnivalók, itt ez az oldal ezek összekötésével foglalkozik. 
