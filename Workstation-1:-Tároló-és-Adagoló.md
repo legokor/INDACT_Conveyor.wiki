@@ -1,0 +1,1 @@
+Tároló és adagoló(ide muszáj volt írnom valamit)
