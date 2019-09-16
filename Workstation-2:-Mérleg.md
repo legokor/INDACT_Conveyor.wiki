@@ -1,0 +1,1 @@
+_Kötelező alapszöveg, lecserélendő_
