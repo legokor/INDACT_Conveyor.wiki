@@ -1,0 +1,1 @@
+Itt próbálom összegyűjteni a legfontosabb tudnivalókat a Conveyor vezérléséhez szükséges pneumatikáról
