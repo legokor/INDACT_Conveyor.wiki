@@ -17,4 +17,4 @@ Az ez oldal a Conveyor körüli tudástár gyűjtésére szolgál
 
 3.6. [Szállítószalag](https://github.com/legokor/INDACT_Conveyor/wiki/Szállítószalag)
 ### 4. [PLC](https://github.com/legokor/INDACT_Conveyor/wiki/PLC)
-
+4.1. [Laborban található PLC](https://github.com/legokor/INDACT_Conveyor/wiki/Laborban-tal%C3%A1lhat%C3%B3-PLC)
