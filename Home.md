@@ -16,5 +16,5 @@ Az ez oldal a Conveyor körüli tudástár gyűjtésére szolgál
 3.5. [Workstation 4: Szortírozó](https://github.com/legokor/INDACT_Conveyor/wiki/Workstation-4:-Szort%C3%ADroz%C3%B3)
 
 3.6. [Szállítószalag](https://github.com/legokor/INDACT_Conveyor/wiki/Szállítószalag)
-
+### 4. [PLC](https://github.com/legokor/INDACT_Conveyor/wiki/PLC)
 
