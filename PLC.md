@@ -1,6 +1,6 @@
 # Csatlakozás a PLC-hez
 
-INDACT Drive-on talált dolgok: 
+**INDACT Drive-on talált dolgok:  **
 Csatlakozás:  
 > Type of interface: PN/IE  
 > Interface:  a megfelelő hálózati adapter  
