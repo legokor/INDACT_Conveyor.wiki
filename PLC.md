@@ -1,3 +1,7 @@
+## Táp
+* L-barna
+* N-kék
+* föld-zöld-sárga
 # Csatlakozás a PLC-hez
 
 ## INDACT Drive-on talált dolgok:  
