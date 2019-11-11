@@ -14,4 +14,4 @@ A Conveyor Pneumatikája:
 |YP7    |   | Billentő|  
 |YP8    |   |_Szabad_ |  
 |YP9/0  |   | Mérleg-_nagyhenger_|  
-|YP9/1  |   | |  
+|YP9/1  |   | ???|  
