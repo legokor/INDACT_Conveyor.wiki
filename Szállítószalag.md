@@ -19,8 +19,18 @@ Csillag kapcsolás
 
 Motor kábelek: Zöld-Föld, többi fázis
 ### Vezérlés
+**Forgásirány váltás előtt meg kell várni, hogy a motor megálljon!!**
+
 Forgás egyik irányba:
 
 | Kábel  | Jel |
+|:---|:---|
 | Piros  | 1 |
 | Fekete | 0 |
+
+Forgás másik irányba:
+
+| Kábel  | Jel |
+|:---|:---|
+| Piros  | 1 |
+| Fekete | 1 |
