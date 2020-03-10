@@ -11,6 +11,8 @@ Háromfázisú villanymotorok forgásirányát a három fázisvezető közül b�
 A bekötés kapcsolási rajzát a [itt](https://github.com/legokor/INDACT_Conveyor/files/4309551/kapcsolasi.rajzok_-Model.pdf) találod pdf formában 
 
 ![A kapcsoló relék bekötése](https://user-images.githubusercontent.com/32803252/76268041-01d64b80-626d-11ea-9523-36d38e24df35.png)
+
+A feliratok a kábel színét jelzik
 ### Táp
 A 3 db. fázisvezetőt a villanymotor U1-V1-W1 pontjaira, a védőföldelést a földelő csavarhoz kell bekötni kábelsaruk segítségével. A [kapocsléceket](https://www.google.com/search?q=kapocsl%C3%A9c&oq=kapocsl%C3%A9c&aqs=chrome..69i57.1927j0j1&sourceid=chrome&ie=UTF-8) a villanymotor tekercselésének és a hálózati feszültségnek, ill. – ha van – a frekvenciaváltó által leadott feszültségnek megfelelően kell elhelyezni. Villanymotor direkt indításakor 3x400V-os hálózat esetén 230/400V-os tekercselésű villanymotorokat csillag, 400/690V-os tekercselésű villanymotorokat deltakapcsolásba kell kötni.
 
